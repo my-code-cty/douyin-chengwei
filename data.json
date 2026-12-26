@@ -1,0 +1,61 @@
+{
+  "profile": {
+    "name": "Tên Idol",
+    "id": "id_douyin",
+    "avatar": "https://via.placeholder.com/200x200.png?text=Avatar",
+    "bio": "Trang lưu trữ video & ảnh từ Douyin.",
+    "following": "4",
+    "followers": "1.338",
+    "likes": "14,2K",
+    "douyinProfileUrl": "https://www.douyin.com/user/MS4wLjABAAAAfx-Jsj8B9JqZdR6WRw01vAQUISeFIYAVRXzqldIwSdJV1Y7d2dKHDIMWK0hpjz73",
+    "douyinLiveUrl": "https://live.douyin.com/",
+    "isLive": false,
+    "liveTitle": "Đang phát trực tiếp trên Douyin",
+    "updatedAt": "2026-12-27T01:34:00+07:00"
+  },
+  "highlights": [
+    {
+      "label": "Nổi bật",
+      "img": "https://via.placeholder.com/120x120.png?text=1",
+      "url": "#grid"
+    },
+    {
+      "label": "Clip hay",
+      "img": "https://via.placeholder.com/120x120.png?text=2",
+      "url": "#grid"
+    },
+    {
+      "label": "Ảnh đẹp",
+      "img": "https://via.placeholder.com/120x120.png?text=3",
+      "url": "#grid"
+    }
+  ],
+  "posts": [
+    {
+      "id": "001",
+      "type": "video",
+      "views": "12,2K",
+      "cover": "https://via.placeholder.com/450x600/22222a/ffffff?text=Video+1",
+      "media": [
+        "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+      ],
+      "caption": "Day 1 #fly #idol",
+      "publishedAt": 1735200000,
+      "sourceUrl": "https://www.douyin.com/user/MS4wLjABAAAAfx-Jsj8B9JqZdR6WRw01vAQUISeFIYAVRXzqldIwSdJV1Y7d2dKHDIMWK0hpjz73"
+    },
+    {
+      "id": "002",
+      "type": "image",
+      "views": "8,4K",
+      "cover": "https://via.placeholder.com/450x600/f3c6bd/161823?text=Album+3+anh",
+      "media": [
+        "https://via.placeholder.com/600x800/f3c6bd/161823?text=Anh+1",
+        "https://via.placeholder.com/600x800/c9daf8/161823?text=Anh+2",
+        "https://via.placeholder.com/600x800/d9ead3/161823?text=Anh+3"
+      ],
+      "caption": "Bộ ảnh mới #photo",
+      "publishedAt": 1735100000,
+      "sourceUrl": "https://www.douyin.com/user/MS4wLjABAAAAfx-Jsj8B9JqZdR6WRw01vAQUISeFIYAVRXzqldIwSdJV1Y7d2dKHDIMWK0hpjz73"
+    }
+  ]
+}
